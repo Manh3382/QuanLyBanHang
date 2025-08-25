@@ -1,0 +1,6 @@
+:root { --spacing: 0.75rem; }
+.container { padding-top: var(--spacing); padding-bottom: var(--spacing); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 1rem; }
+.error { background: #ffe5e5; border: 1px solid #ffaaaa; padding: 0.75rem; border-radius: 8px; }
+.row { display: grid; grid-template-columns: 1fr 150px; gap: 0.5rem; margin-bottom: 0.5rem; }
+table td, table th { white-space: nowrap; }
